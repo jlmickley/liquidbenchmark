@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Xcode user/local state
+*.xcuserstate
+xcuserdata/
+DerivedData/
+build/
+*.xcresult
+
+# SwiftPM/build outputs
+.build/
+.swiftpm/
+
+# Local/private OpenClaw/persona files
+.openclaw/
+AGENTS.md
+BOOTSTRAP.md
+HANDOFF_NOTES.md
+HEARTBEAT.md
+IDENTITY.md
+SOUL.md
+TOOLS.md
+USER.md
+
+# Local datasets and scratch files are large/private; keep source + tests in git.
+data/
+scratch/

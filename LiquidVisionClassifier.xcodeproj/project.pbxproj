@@ -1,0 +1,590 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		DE9114862FCE38AF00D37F7C /* LeapSDK in Frameworks */ = {isa = PBXBuildFile; productRef = E8A232E22A9E58A400A1A1A1 /* LeapSDK */; };
+		DE9114852FCE38AF00D37F7C /* LeapModelDownloader in Frameworks */ = {isa = PBXBuildFile; productRef = E8A232E12A9E58A400A1A1A1 /* LeapModelDownloader */; };
+		E8A232AC2A9E58A400A1A1A1 /* MLX in Frameworks */ = {isa = PBXBuildFile; productRef = E8A232E32A9E58A400A1A1A1 /* MLX */; };
+		E8A232AD2A9E58A400A1A1A1 /* MLXLMCommon in Frameworks */ = {isa = PBXBuildFile; productRef = E8A232E42A9E58A400A1A1A1 /* MLXLMCommon */; };
+		E8A232AE2A9E58A400A1A1A1 /* MLXVLM in Frameworks */ = {isa = PBXBuildFile; productRef = E8A232E52A9E58A400A1A1A1 /* MLXVLM */; };
+		E8A232A12A9E58A400A1A1A1 /* LiquidVisionClassifierApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8A232912A9E58A400A1A1A1 /* LiquidVisionClassifierApp.swift */; };
+		E8A232A22A9E58A400A1A1A1 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8A232922A9E58A400A1A1A1 /* MainView.swift */; };
+		E8A232A32A9E58A400A1A1A1 /* LiquidAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8A232932A9E58A400A1A1A1 /* LiquidAPIClient.swift */; };
+		E8A232A42A9E58A400A1A1A1 /* DatasetManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8A232942A9E58A400A1A1A1 /* DatasetManager.swift */; };
+		E8A232A52A9E58A400A1A1A1 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8A232952A9E58A400A1A1A1 /* SettingsView.swift */; };
+		E8A232A62A9E58A400A1A1A1 /* QuickScanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8A232962A9E58A400A1A1A1 /* QuickScanView.swift */; };
+		E8A232A72A9E58A400A1A1A1 /* TestcaseRunnerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8A232972A9E58A400A1A1A1 /* TestcaseRunnerView.swift */; };
+		E8A232A82A9E58A400A1A1A1 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8A232982A9E58A400A1A1A1 /* Theme.swift */; };
+		E8A232A92A9E58A400A1A1A1 /* LeapClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8A232992A9E58A400A1A1A1 /* LeapClassifier.swift */; };
+		E8A232AA2A9E58A400A1A1A1 /* InferenceMetrics.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8A2329A2A9E58A400A1A1A1 /* InferenceMetrics.swift */; };
+		E8A232AB2A9E58A400A1A1A1 /* MLXClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8A2329B2A9E58A400A1A1A1 /* MLXClassifier.swift */; };
+		E8A233012A9E58A400A1A1A1 /* ImageBenchmarkModeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8A233002A9E58A400A1A1A1 /* ImageBenchmarkModeView.swift */; };
+		E8A233112A9E58A400A1A1A1 /* ImageBenchmarkUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8A233102A9E58A400A1A1A1 /* ImageBenchmarkUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		E8A232852A9E58A400A1A1A1 /* LiquidVisionClassifier.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LiquidVisionClassifier.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E8A233122A9E58A400A1A1A1 /* LiquidVisionClassifierImageBenchmarkUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LiquidVisionClassifierImageBenchmarkUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E8A232912A9E58A400A1A1A1 /* LiquidVisionClassifierApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiquidVisionClassifierApp.swift; sourceTree = "<group>"; };
+		E8A232922A9E58A400A1A1A1 /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		E8A232932A9E58A400A1A1A1 /* LiquidAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiquidAPIClient.swift; sourceTree = "<group>"; };
+		E8A232942A9E58A400A1A1A1 /* DatasetManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatasetManager.swift; sourceTree = "<group>"; };
+		E8A232952A9E58A400A1A1A1 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		E8A232962A9E58A400A1A1A1 /* QuickScanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickScanView.swift; sourceTree = "<group>"; };
+		E8A232972A9E58A400A1A1A1 /* TestcaseRunnerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestcaseRunnerView.swift; sourceTree = "<group>"; };
+		E8A232982A9E58A400A1A1A1 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		E8A232992A9E58A400A1A1A1 /* LeapClassifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeapClassifier.swift; sourceTree = "<group>"; };
+		E8A2329A2A9E58A400A1A1A1 /* InferenceMetrics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InferenceMetrics.swift; sourceTree = "<group>"; };
+		E8A2329B2A9E58A400A1A1A1 /* MLXClassifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MLXClassifier.swift; sourceTree = "<group>"; };
+		E8A233002A9E58A400A1A1A1 /* ImageBenchmarkModeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageBenchmarkModeView.swift; sourceTree = "<group>"; };
+		E8A233102A9E58A400A1A1A1 /* ImageBenchmarkUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageBenchmarkUITests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E8A232872A9E58A400A1A1A1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DE9114862FCE38AF00D37F7C /* LeapSDK in Frameworks */,
+				DE9114852FCE38AF00D37F7C /* LeapModelDownloader in Frameworks */,
+				E8A232AC2A9E58A400A1A1A1 /* MLX in Frameworks */,
+				E8A232AD2A9E58A400A1A1A1 /* MLXLMCommon in Frameworks */,
+				E8A232AE2A9E58A400A1A1A1 /* MLXVLM in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E8A233172A9E58A400A1A1A1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E8A232822A9E58A400A1A1A1 = {
+			isa = PBXGroup;
+			children = (
+				E8A232832A9E58A400A1A1A1 /* LiquidVisionClassifier */,
+				E8A233132A9E58A400A1A1A1 /* LiquidVisionClassifierImageBenchmarkUITests */,
+				E8A232842A9E58A400A1A1A1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E8A232832A9E58A400A1A1A1 /* LiquidVisionClassifier */ = {
+			isa = PBXGroup;
+			children = (
+				E8A232912A9E58A400A1A1A1 /* LiquidVisionClassifierApp.swift */,
+				E8A232922A9E58A400A1A1A1 /* MainView.swift */,
+				E8A232932A9E58A400A1A1A1 /* LiquidAPIClient.swift */,
+				E8A232942A9E58A400A1A1A1 /* DatasetManager.swift */,
+				E8A232952A9E58A400A1A1A1 /* SettingsView.swift */,
+				E8A232962A9E58A400A1A1A1 /* QuickScanView.swift */,
+				E8A232972A9E58A400A1A1A1 /* TestcaseRunnerView.swift */,
+				E8A232982A9E58A400A1A1A1 /* Theme.swift */,
+				E8A232992A9E58A400A1A1A1 /* LeapClassifier.swift */,
+				E8A2329A2A9E58A400A1A1A1 /* InferenceMetrics.swift */,
+				E8A2329B2A9E58A400A1A1A1 /* MLXClassifier.swift */,
+				E8A233002A9E58A400A1A1A1 /* ImageBenchmarkModeView.swift */,
+			);
+			path = LiquidVisionClassifier;
+			sourceTree = "<group>";
+		};
+		E8A232842A9E58A400A1A1A1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E8A232852A9E58A400A1A1A1 /* LiquidVisionClassifier.app */,
+				E8A233122A9E58A400A1A1A1 /* LiquidVisionClassifierImageBenchmarkUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E8A233132A9E58A400A1A1A1 /* LiquidVisionClassifierImageBenchmarkUITests */ = {
+			isa = PBXGroup;
+			children = (
+				E8A233102A9E58A400A1A1A1 /* ImageBenchmarkUITests.swift */,
+			);
+			path = LiquidVisionClassifierImageBenchmarkUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXContainerItemProxy section */
+		E8A2331D2A9E58A400A1A1A1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E8A232812A9E58A400A1A1A1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E8A232892A9E58A400A1A1A1;
+			remoteInfo = LiquidVisionClassifier;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXNativeTarget section */
+		E8A233192A9E58A400A1A1A1 /* LiquidVisionClassifierImageBenchmarkUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E8A2331C2A9E58A400A1A1A1 /* Build configuration list for PBXNativeTarget "LiquidVisionClassifierImageBenchmarkUITests" */;
+			buildPhases = (
+				E8A233162A9E58A400A1A1A1 /* Sources */,
+				E8A233172A9E58A400A1A1A1 /* Frameworks */,
+				E8A233182A9E58A400A1A1A1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E8A2331E2A9E58A400A1A1A1 /* PBXTargetDependency */,
+			);
+			name = LiquidVisionClassifierImageBenchmarkUITests;
+			packageProductDependencies = (
+			);
+			productName = LiquidVisionClassifierImageBenchmarkUITests;
+			productReference = E8A233122A9E58A400A1A1A1 /* LiquidVisionClassifierImageBenchmarkUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		E8A232892A9E58A400A1A1A1 /* LiquidVisionClassifier */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E8A2328D2A9E58A400A1A1A1 /* Build configuration list for PBXNativeTarget "LiquidVisionClassifier" */;
+			buildPhases = (
+				E8A232862A9E58A400A1A1A1 /* Sources */,
+				E8A232872A9E58A400A1A1A1 /* Frameworks */,
+				E8A232882A9E58A400A1A1A1 /* Resources */,
+				E8A232F12A9E58A400A1A1A1 /* Codesign Embedded Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LiquidVisionClassifier;
+			packageProductDependencies = (
+				E8A232E22A9E58A400A1A1A1 /* LeapSDK */,
+				E8A232E12A9E58A400A1A1A1 /* LeapModelDownloader */,
+				E8A232E32A9E58A400A1A1A1 /* MLX */,
+				E8A232E42A9E58A400A1A1A1 /* MLXLMCommon */,
+				E8A232E52A9E58A400A1A1A1 /* MLXVLM */,
+			);
+			productName = LiquidVisionClassifier;
+			productReference = E8A232852A9E58A400A1A1A1 /* LiquidVisionClassifier.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E8A232812A9E58A400A1A1A1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					E8A232892A9E58A400A1A1A1 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					E8A233192A9E58A400A1A1A1 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = E8A232892A9E58A400A1A1A1;
+					};
+				};
+			};
+			buildConfigurationList = E8A2328A2A9E58A400A1A1A1 /* Build configuration list for PBXProject "LiquidVisionClassifier" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E8A232822A9E58A400A1A1A1;
+			packageReferences = (
+				E8A232D12A9E58A400A1A1A1 /* XCRemoteSwiftPackageReference "leap-sdk" */,
+				E8A232D22A9E58A400A1A1A1 /* XCRemoteSwiftPackageReference "mlx-swift" */,
+				E8A232D32A9E58A400A1A1A1 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */,
+			);
+			productRefGroup = E8A232842A9E58A400A1A1A1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E8A232892A9E58A400A1A1A1 /* LiquidVisionClassifier */,
+				E8A233192A9E58A400A1A1A1 /* LiquidVisionClassifierImageBenchmarkUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E8A232882A9E58A400A1A1A1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E8A233182A9E58A400A1A1A1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		E8A232F12A9E58A400A1A1A1 /* Codesign Embedded Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Codesign Embedded Frameworks";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "echo \"Codesigning all nested embedded frameworks and libraries...\"\nif [ -d \"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}\" ]; then\n    find \"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}\" -depth \\( -name \"*.dylib\" -o -name \"*.framework\" \\) | while read -r file; do\n        echo \"Signing: $file\"\n        /usr/bin/codesign --force --sign \"${EXPANDED_CODE_SIGN_IDENTITY:-\\\"-\\\"}\" --preserve-metadata=identifier,entitlements,flags \"$file\"\n    done\nfi\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E8A232862A9E58A400A1A1A1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E8A232A12A9E58A400A1A1A1 /* LiquidVisionClassifierApp.swift in Sources */,
+				E8A232A22A9E58A400A1A1A1 /* MainView.swift in Sources */,
+				E8A232A32A9E58A400A1A1A1 /* LiquidAPIClient.swift in Sources */,
+				E8A232A42A9E58A400A1A1A1 /* DatasetManager.swift in Sources */,
+				E8A232A52A9E58A400A1A1A1 /* SettingsView.swift in Sources */,
+				E8A232A62A9E58A400A1A1A1 /* QuickScanView.swift in Sources */,
+				E8A232A72A9E58A400A1A1A1 /* TestcaseRunnerView.swift in Sources */,
+				E8A232A82A9E58A400A1A1A1 /* Theme.swift in Sources */,
+				E8A232A92A9E58A400A1A1A1 /* LeapClassifier.swift in Sources */,
+				E8A232AA2A9E58A400A1A1A1 /* InferenceMetrics.swift in Sources */,
+				E8A232AB2A9E58A400A1A1A1 /* MLXClassifier.swift in Sources */,
+				E8A233012A9E58A400A1A1A1 /* ImageBenchmarkModeView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E8A233162A9E58A400A1A1A1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E8A233112A9E58A400A1A1A1 /* ImageBenchmarkUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E8A2331E2A9E58A400A1A1A1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E8A232892A9E58A400A1A1A1 /* LiquidVisionClassifier */;
+			targetProxy = E8A2331D2A9E58A400A1A1A1 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		E8A2328B2A9E58A400A1A1A1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_REFS_TO_NON_SELF = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_ACTUAL = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+			};
+			name = Debug;
+		};
+		E8A2328C2A9E58A400A1A1A1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_REFS_TO_NON_SELF = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_ACTUAL = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+			};
+			name = Release;
+		};
+		E8A2328E2A9E58A400A1A1A1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = SQC4PL7MM4;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = LiquidVisionClassifier/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ailatech.LiquidVisionClassifier;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) LEAP_DUAL_IMPORT_ALLOW=1";
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"LEAP_DUAL_IMPORT_ALLOW=1",
+				);
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E8A2328F2A9E58A400A1A1A1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = SQC4PL7MM4;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = LiquidVisionClassifier/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ailatech.LiquidVisionClassifier;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) LEAP_DUAL_IMPORT_ALLOW=1";
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"LEAP_DUAL_IMPORT_ALLOW=1",
+				);
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E8A2331A2A9E58A400A1A1A1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = SQC4PL7MM4;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ailatech.LiquidVisionClassifier.ImageBenchmarkUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E8A2331B2A9E58A400A1A1A1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = SQC4PL7MM4;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ailatech.LiquidVisionClassifier.ImageBenchmarkUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E8A2328A2A9E58A400A1A1A1 /* Build configuration list for PBXProject "LiquidVisionClassifier" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E8A2328B2A9E58A400A1A1A1 /* Debug */,
+				E8A2328C2A9E58A400A1A1A1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E8A2328D2A9E58A400A1A1A1 /* Build configuration list for PBXNativeTarget "LiquidVisionClassifier" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E8A2328E2A9E58A400A1A1A1 /* Debug */,
+				E8A2328F2A9E58A400A1A1A1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E8A2331C2A9E58A400A1A1A1 /* Build configuration list for PBXNativeTarget "LiquidVisionClassifierImageBenchmarkUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E8A2331A2A9E58A400A1A1A1 /* Debug */,
+				E8A2331B2A9E58A400A1A1A1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		E8A232D12A9E58A400A1A1A1 /* XCRemoteSwiftPackageReference "leap-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Liquid4All/leap-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.10.9;
+			};
+		};
+		E8A232D22A9E58A400A1A1A1 /* XCRemoteSwiftPackageReference "mlx-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ml-explore/mlx-swift.git";
+			requirement = {
+				kind = upToNextMinorVersion;
+				minimumVersion = 0.31.4;
+			};
+		};
+		E8A232D32A9E58A400A1A1A1 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ml-explore/mlx-swift-lm.git";
+			requirement = {
+				kind = exactVersion;
+				version = 2.31.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E8A232E22A9E58A400A1A1A1 /* LeapSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E8A232D12A9E58A400A1A1A1 /* XCRemoteSwiftPackageReference "leap-sdk" */;
+			productName = LeapSDK;
+		};
+		E8A232E12A9E58A400A1A1A1 /* LeapModelDownloader */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E8A232D12A9E58A400A1A1A1 /* XCRemoteSwiftPackageReference "leap-sdk" */;
+			productName = LeapModelDownloader;
+		};
+		E8A232E32A9E58A400A1A1A1 /* MLX */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E8A232D22A9E58A400A1A1A1 /* XCRemoteSwiftPackageReference "mlx-swift" */;
+			productName = MLX;
+		};
+		E8A232E42A9E58A400A1A1A1 /* MLXLMCommon */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E8A232D32A9E58A400A1A1A1 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */;
+			productName = MLXLMCommon;
+		};
+		E8A232E52A9E58A400A1A1A1 /* MLXVLM */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E8A232D32A9E58A400A1A1A1 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */;
+			productName = MLXVLM;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = E8A232812A9E58A400A1A1A1 /* Project object */;
+}
